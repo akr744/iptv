@@ -1,0 +1,406 @@
+﻿#EXTM3U
+#EXTINF:0,AZTV
+#EXTGRP:Azerbaycan - TV 
+http://str2.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8?
+#EXTINF:0,ictimai TV
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/ictimai-tv.m3u8
+#EXTINF:0,Xəzər TV
+#EXTGRP:Azerbaycan - TV 
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/xezer-tv.m3u8
+#EXTINF:0,ATV Az
+#EXTGRP:Azerbaycan - TV 
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:0,Space TV
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/space-tv.m3u8
+#EXTINF:0,ARB TV
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
+#EXTINF:0,ARB 24
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-24.m3u8
+#EXTINF:0,Baku TV
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/baku-tv.m3u8
+#EXTINF:0,Real TV
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/real-tv.m3u8
+#EXTINF:0,Mədəniyyət TV
+#EXTGRP:Azerbaycan - TV 
+http://str2.yodacdn.net/medeniyyettele/tracks-v1a1/mono.ts.m3u8?
+#EXTINF:0,Kanal S
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/kanal-s.m3u8
+#EXTINF:0,Dunya TV
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/dunya-tv.m3u8
+#EXTINF:0,CBC AZ
+#EXTGRP:Azerbaycan - TV 
+https://stream.cbctv.az:5443/LiveApp/streams/cbctv.m3u8
+#EXTINF:0,Kəpəz TV
+#EXTGRP:Azerbaycan - TV 
+http://85.132.78.122:8050/dashjs/stream/index.mpd
+#EXTINF:0,AzStar TV
+#EXTGRP:Azerbaycan - TV 
+http://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u88
+#EXTINF:0,CBC SPORT AZ 
+#EXTGRP:Azerbaycan - TV 
+http://vipkentken.top:8080/VIP012601746460758427/cff1522edc0b/25123
+#EXTINF:0,idman TV
+#EXTGRP:Azerbaycan - TV 
+http://str2.yodacdn.net/idman_300_to_small/tracks-v1a1/mono.m3u8?
+#EXTINF:0,El TV
+#EXTGRP:Azerbaycan - TV 
+http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:0,Live TV AZ
+#EXTGRP:Azerbaycan - TV 
+http://tv.mobyservice.ru/livetv/index.m3u8
+#EXTINF:0,TMB AZ
+#EXTGRP:Azerbaycan - TV 
+http://str.yodacdn.net/tmb_az_app/tracks-v1a1/mono.m3u8?token=tmb_app_token_13579
+#EXTINF:0,Muz TV AZ
+#EXTGRP:Azerbaycan - TV 
+http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/mtv-azerbaycan.m3u8
+#EXTINF:0,Vostok TV
+#EXTGRP:Azerbaycan - TV 
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:0,Ayaz TV
+#EXTGRP:Azerbaycan - TV 
+http://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/AyazTV_400k.m3u8
+#EXTINF:0,Mahni TV
+#EXTGRP:Azerbaycan - TV 
+http://xantv.site:41480/MahniTV/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,KN TV
+#EXTGRP:Azerbaycan - TV 
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:0,ATV AZ HD
+#EXTGRP:Azerbaycan - TV 
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:0,Тест
+#EXTGRP:Azerbaycan - TV 
+http://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
+#EXTINF:0,AZTV
+#EXTGRP:Azerbaycan копия 2
+http://live.mediabaytv.workers.dev/?ID=114?
+#EXTINF:0,ictimai TV
+#EXTGRP:Azerbaycan копия 2
+http://live.mediabaytv.workers.dev/?ID=90
+#EXTINF:0,Xezer TV
+#EXTGRP:Azerbaycan копия 2
+https://live.mediabaytv.workers.dev/?ID=104
+#EXTINF:0,ATV Az
+#EXTGRP:Azerbaycan копия 2
+http://live.mediabaytv.workers.dev/?ID=86
+#EXTINF:0,Space TV
+#EXTGRP:Azerbaycan копия 2
+http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/space-tv.m3u8
+#EXTINF:0,ARB TV
+#EXTGRP:Azerbaycan копия 2
+http://live.mediabaytv.workers.dev/?ID=571
+#EXTINF:0,ARB  24
+#EXTGRP:Azerbaycan копия 2
+http://live.mediabaytv.workers.dev/?ID=572
+#EXTINF:0,Baku TV
+#EXTGRP:Azerbaycan копия 2
+http://inlnk.ru/go1mpj
+#EXTINF:0,Real TV
+#EXTGRP:Azerbaycan копия 2
+http://live.mediabaytv.workers.dev/?ID=475
+#EXTINF:0,CBC Sport AZ
+#EXTGRP:Azerbaycan копия 2
+http://live.mediabaytv.workers.dev/?ID=154
+#EXTINF:0,Power TV Show
+#EXTGRP:Turkiye - TV
+http://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:0,TRT 1
+#EXTGRP:Turkiye - TV
+http://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:0,ATV Turkiye
+#EXTGRP:Turkiye - TV
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:0,TV 8
+#EXTGRP:Turkiye - TV
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
+#EXTINF:0,Show TV
+#EXTGRP:Turkiye - TV
+http://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:0,TV 8 HD
+#EXTGRP:Turkiye - TV
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
+#EXTINF:0,TV 8 int
+#EXTGRP:Turkiye - TV
+http://185.234.111.229:8000/play/a01x
+#EXTINF:0,Kanal D
+#EXTGRP:Turkiye - TV
+http://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_3_750/playlist.m3u8?
+#EXTINF:0,Star TV
+#EXTGRP:Turkiye - TV
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?&amp;sid=8aetwz4tykn6&amp;app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&amp;ce=3
+#EXTINF:0,Now TV
+#EXTGRP:Turkiye - TV
+http://yrtds0911.xyz:8080/Babaevi84/pdBCMehLKD/6276
+#EXTINF:0,NOW TV
+#EXTGRP:Turkiye - TV
+http://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:0,Kanal 7
+#EXTGRP:Turkiye - TV
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?
+#EXTINF:0,A2 TV
+#EXTGRP:Turkiye - TV
+http://65.21.85.175:8000/play/a00f/index.m3u8?token=livetv
+#EXTINF:0,Haber Global
+#EXTGRP:Turkiye - TV
+http://ensonhaber-live.ercdn.net/haberglobal/haberglobal_720p.m3u8
+#EXTINF:0,TRT1 SD
+#EXTGRP:Turkiye - TV
+http://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:0,TRT Haber
+#EXTGRP:Turkiye - TV
+http://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+#EXTINF:0,TRT Turk
+#EXTGRP:Turkiye - TV
+http://trt.daioncdn.net/trt-1/master.m3u8?app=web
+#EXTINF:0,TRT Belgesel
+#EXTGRP:Turkiye - TV
+https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8
+#EXTINF:0,TRT 3 Spor
+#EXTGRP:Turkiye - TV
+http://canlitvulusal.xyz/live/trtsporyildiz/index.m3u8
+#EXTINF:0,Beyaz TV
+#EXTGRP:Turkiye - TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_480p.m3u8
+#EXTINF:0,Kral TV
+#EXTGRP:Turkiye - TV
+http://dygvideo.dygdigital.com/live/hls/kralpop
+#EXTINF:0,360 TV
+#EXTGRP:Turkiye - TV
+https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8
+#EXTINF:0,Power TV
+#EXTGRP:Turkiye - TV
+http://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:0,TMB TUR
+#EXTGRP:Turkiye - TV
+http://str.yodacdn.net/tmbtr/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,Cine 5
+#EXTGRP:Turkiye - TV
+http://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:0,Setanta Sports 1
+#EXTGRP:Turkiye - TV
+http://s8.rafail1982.uz/1263/tracks-v1a1a1/mono.m3u8
+#EXTINF:0,Dost TV
+#EXTGRP:Turkiye - TV
+https://dost.stream.emsal.im/tv/live.m3u8
+#EXTINF:0,A Sport
+#EXTGRP:Turkiye - TV
+http://pcegnuxb.megogo.xyz/iptv/TZVYWDA3L2TXRE/6832/index.m3u8
+#EXTINF:0,Eurostar
+#EXTGRP:Turkiye - TV
+http://germanyservers1.net:8080/enis4837/enis9493/88965
+#EXTINF:0,ATV Turk
+#EXTGRP:Turkiye - TV
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:0,ATV Avrupa
+#EXTGRP:Turkiye - TV
+http://185.234.111.229:8000/play/a018
+#EXTINF:0,1 канал
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
+#EXTINF:0,Россия 1
+#EXTGRP:Россия - TV
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/russia1-sd/index.m3u8
+#EXTINF:0,НТВ SD
+#EXTGRP:Россия - TV
+http://cdn.ntv.ru/ntv1_sd/tracks-v1a1/rewind-7150.m3u8
+#EXTINF:0,НТВ HD
+#EXTGRP:Россия - TV
+http://livetv.mylifeisgood.net.ru/channels/ntvhd.m3u8
+#EXTINF:0,Россия 24
+#EXTGRP:Россия - TV
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/russia24-sd/index.m3u8
+#EXTINF:0,Тольятти 24
+#EXTGRP:Россия - TV
+http://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_TOLYTTI24/variant.m3u8?version=2
+#EXTINF:0,Матч ТВ
+#EXTGRP:Россия - TV
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+#EXTINF:0,5 канал
+#EXTGRP:Россия - TV
+http://hlsstr01.svc.iptv.rt.ru/hls/CH_5TV/variant.m3u8?
+#EXTINF:0,Рен ТВ
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:0,Домашний
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+#EXTINF:0,РБК
+#EXTGRP:Россия - TV
+https://online-video.rbc.ru/online/rbctvhd_576p/index.m3u8?e=e4&amp;t=MCcypF
+#EXTINF:0,ТВ3
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:0,Пятница
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:0,СТС
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+#EXTINF:0,ТВЦ
+#EXTGRP:Россия - TV
+http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
+#EXTINF:0,ТНТ
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
+#EXTINF:0,ОТР
+#EXTGRP:Россия - TV
+http://hlsstr01.svc.iptv.rt.ru/hls/CH_OTR/variant.m3u8
+#EXTINF:0,Звезда
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
+#EXTINF:0,МИР
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
+#EXTINF:0,Карусель
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:0,Ani
+#EXTGRP:Россия - TV
+http://stv.mediacdn.ru/live/cdn/ani/playlist.m3u8
+#EXTINF:0,Мульт
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
+#EXTINF:0,Nickelodeon USA
+#EXTGRP:Россия - TV
+http://23.237.104.106:8080/USA_NICKELODEON/index.m3u8
+#EXTINF:0,ТНВ Татарстан
+#EXTGRP:Россия - TV
+https://user91229.clients-cdnnow.ru/hls/user91229_1_480/index.m3u8
+#EXTINF:0,Бокс ТВ
+#EXTGRP:Россия - TV
+http://91.194.191.241:8081/chid460\tracks-v1a1/mono.m3u8
+#EXTINF:0,Матч Боец
+#EXTGRP:Россия - TV
+http://31.148.48.15:80/Match_Boec/index.m3u8?token=test
+#EXTINF:0,ММА ТВ
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+#EXTINF:0,RU ТВ HD
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8
+#EXTINF:0,Матч Премьер
+#EXTGRP:Россия - TV
+http://iptv46.mcx-ix.ru:8077/nash-football/index.m3u8
+#EXTINF:0,Че ТВ
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:0,Че TV
+#EXTGRP:Россия - TV
+http://iptv46.mcx-ix.ru:8077/che/index.m3u8
+#EXTINF:0,Победа
+#EXTGRP:Россия - TV
+http://188.225.31.197/bpk-tv/000004534/tve/index.m3u8
+#EXTINF:0,НТВ сериал
+#EXTGRP:Россия - TV
+http://cdn2.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
+#EXTINF:0,МУЗ ТВ
+#EXTGRP:Россия - TV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:0,Vostok TV
+#EXTGRP:Россия - TV
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:0,Перец
+#EXTGRP:Россия - TV
+http://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
+#EXTINF:0,NatGeo Wild
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
+#EXTINF:0,Animal Planet
+#EXTGRP:Россия - TV
+http://146.120.14.239:3001/play/a06z
+#EXTINF:0,Discovery
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1039/tracks-v1a1/mono.m3u8
+#EXTINF:0,Зоо ТВ
+#EXTGRP:Россия - TV
+http://31148.rafail1982.uz/Zoo_TV/index.m3u8
+#EXTINF:0,Охота и рыбалка
+#EXTGRP:Россия - TV
+http://mfe01.cliptv.az/dash/Oxota_i_Ribalka_SDkjk467.ism/playlist.mpd
+#EXTINF:0,Моя планета
+#EXTGRP:Россия - TV
+http://194.143.148.28:8080/Nauka20/index.m3u8
+#EXTINF:0,Galaxy-Тайны галактики
+#EXTGRP:Россия - TV
+http://iptv.itv.uz/hls/live/t/ltoj2X-Ihouezh1Gvb4Xxg/e/1767599695/1472/index.m3u8?ip=213.183.53.193
+#EXTINF:0,Индийское кино
+#EXTGRP:Россия - TV
+http://188.113.190.12/329/index.m3u8
+#EXTINF:0,Индия
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
+#EXTINF:0,Bollywood TV
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1144/tracks-v1a1/mono.m3u8
+#EXTINF:0,Русский роман
+#EXTGRP:Россия - TV
+http://iptv46.mcx-ix.ru:8077/rus-roman/index.m3u8
+#EXTINF:0,Дом кино
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинохит
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинопремьера
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мужское кино
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1237/tracks-v1a1/mono.m3u8
+#EXTINF:0,Еврокино
+#EXTGRP:Россия - TV
+http://31.148.48.15/Evrokino/index.m3u8
+#EXTINF:0,Киносвидание
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
+#EXTINF:0,Киносемья
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8
+#EXTINF:0,Родное кино
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
+#EXTINF:0,Любимое кино
+#EXTGRP:Россия - TV
+http://130.193.73.10:8937/play/a037
+#EXTINF:0,Amedia 1
+#EXTGRP:Россия - TV
+http://sc.id-tv.kz/A1.m3u8
+#EXTINF:0,TV1000
+#EXTGRP:Россия - TV
+https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мосфильм
+#EXTGRP:Россия - TV
+https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-3k_v5.m3u8
+#EXTINF:0,Yurd FM
+#EXTGRP:Azərbaycan Radio
+https://restreamer.livetv.az/memfs/a6cecb21-e17c-4f32-8854-0b72d57211d8_output_0.m3u8?
+#EXTINF:0,ATV Radio 106.3 FM
+#EXTGRP:Azərbaycan Radio
+http://stream.atv.az/WebRTCAppEE/streams/517878792239218486180700.m3u8
+#EXTINF:0,Xəzər Radio
+#EXTGRP:Azərbaycan Radio
+http://s40.myradiostream.com:22546/listen.mp3
+#EXTINF:0,Azərbaycan Radio 105 FM
+#EXTGRP:Azərbaycan Radio
+http://str.yodacdn.net/radio_respublica/tracks-a1/mono.m3u8
+#EXTINF:0,Araz Radio
+#EXTGRP:Azərbaycan Radio
+http://s14.myradiostream.com:30454/listen.mp3
+#EXTINF:0,İctimai Radio 90 FM
+#EXTGRP:Azərbaycan Radio
+https://str.yodacdn.net/radio_ictimai/tracks-a1/mono.ts.m3u8?
+#EXTINF:0,Naxcivan Radio
+#EXTGRP:Azərbaycan Radio
+https://str.yodacdn.net/naxcivanradio/tracks-a1/mono.ts.m3u8?
+#EXTINF:0,Beynəlxalq Radio
+#EXTGRP:Azərbaycan Radio
+http://str.yodacdn.net/radio_int/tracks-a1/mono.m3u8
