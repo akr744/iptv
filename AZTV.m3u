@@ -1,91 +1,103 @@
 #EXTM3U
 #EXTINF:0,AZTV
-#EXTGRP:Azerbaycan - TV 
-http://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
+#EXTGRP:Azerbaycan - TV
+https://operativmm.az/tvs/az/stream9/stream.m3u8
 #EXTINF:0,ictimai TV
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/ictimai-tv.m3u8
+#EXTGRP:Azerbaycan - TV
+https://operativmm.az/tvs/ictimai/stream6/stream.m3u8
 #EXTINF:0,Xəzər TV
-#EXTGRP:Azerbaycan - TV 
-http://xezerxeber.az/stream/main_stream.m3u8
+#EXTGRP:Azerbaycan - TV
+https://operativmm.az/tvs/xezer/stream/stream.m3u8
 #EXTINF:0,ATV Az
-#EXTGRP:Azerbaycan - TV 
+#EXTGRP:Azerbaycan - TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:0,Space TV
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/space-tv.m3u8
 #EXTINF:0,ARB TV
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
+#EXTGRP:Azerbaycan - TV
+https://operativmm.az/tvs/arb/stream5/stream.m3u8
+#EXTINF:0,Space TV
+#EXTGRP:Azerbaycan - TV
+https://operativmm.az/tvs/space/stream8/stream.m3u8
 #EXTINF:0,ARB 24
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-24.m3u8
+#EXTGRP:Azerbaycan - TV
+https://operativmm.az/tvs/arb24/stream/stream.m3u8
 #EXTINF:0,Baku TV
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/baku-tv.m3u8
+#EXTGRP:Azerbaycan - TV
+https://rtmp.baku.tv/hls/bakutv_480p.m3u8
 #EXTINF:0,Real TV
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/real-tv.m3u8
+#EXTGRP:Azerbaycan - TV
+https://operativmm.az/tvs/realtv/stream2/stream.m3u8
+#EXTINF:0,APA TV
+#EXTGRP:Azerbaycan - TV
+http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:0,Mədəniyyət TV
-#EXTGRP:Azerbaycan - TV 
+#EXTGRP:Azerbaycan - TV
 http://str2.yodacdn.net/medeniyyettele/tracks-v1a1/mono.ts.m3u8?
 #EXTINF:0,Kanal S
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/kanal-s.m3u8
+#EXTGRP:Azerbaycan - TV
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 #EXTINF:0,Dunya TV
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/dunya-tv.m3u8
+#EXTGRP:Azerbaycan - TV
+https://stream.dunyatv.az/live/dunyatv.m3u8
 #EXTINF:0,CBC AZ
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/cbc.m3u8
-#EXTINF:0,Naxcivan TV
-#EXTGRP:Azerbaycan - TV 
-http://str2.yodacdn.net/ntv/tracks-v1a1/mono.ts.m3u8?token=fca84ec421aa16325ab19935245b2d67a3fa90dc-b044a74b74f5f932c43eec38a0dd1899-1778491691-1778480891
+#EXTGRP:Azerbaycan - TV
+https://tinyurl.com/aleks-u-romki-47/1050/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0,Gunaz TV
-#EXTGRP:Azerbaycan - TV 
-http://176.65.146.189:8701/play/a09x
+#EXTGRP:Azerbaycan - TV
+http://tv.gunaz.tv/hls/live.m3u8
 #EXTINF:0,Kəpəz TV
-#EXTGRP:Azerbaycan - TV 
+#EXTGRP:Azerbaycan - TV
 http://85.132.78.122:8050/dashjs/stream/index.mpd
-#EXTINF:0,35 kanal
-#EXTGRP:Azerbaycan - TV 
-http://str2.yodacdn.net/kanal35/tracks-v1a1/mono.ts.m3u8?token=fca84ec421aa16325ab19935245b2d67a3fa90dc-b044a74b74f5f932c43eec38a0dd1899-1778491691-1778480891
-#EXTINF:0,CBC SPORT AZ 
-#EXTGRP:Azerbaycan - TV 
-http://bde.online24.pm/play/434/16419D145D0E706/video.m3u8
+#EXTINF:0,CBC SPORT AZ
+#EXTGRP:Azerbaycan - TV
+http://94.20.72.66:8000/play/a008
 #EXTINF:0,idman TV
-#EXTGRP:Azerbaycan - TV 
+#EXTGRP:Azerbaycan - TV
 http://str2.yodacdn.net/idman_300_to_small/tracks-v1a1/mono.m3u8?
 #EXTINF:0,El TV
-#EXTGRP:Azerbaycan - TV 
+#EXTGRP:Azerbaycan - TV
 http://85.132.53.162:1935/live/eltv/playlist.m3u8
 #EXTINF:0,Live TV AZ
-#EXTGRP:Azerbaycan - TV 
+#EXTGRP:Azerbaycan - TV
 http://tv.mobyservice.ru/livetv/index.m3u8
+#EXTINF:0,FTV HD
+#EXTGRP:Azerbaycan - TV
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:0,AzStar
+#EXTGRP:Azerbaycan - TV
+http://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
 #EXTINF:0,TMB AZ
-#EXTGRP:Azerbaycan - TV 
-http://str.yodacdn.net/tmb_az_app/tracks-v1a1/mono.m3u8?token=tmb_app_token_13579
+#EXTGRP:Azerbaycan - TV
+https://str.yodacdn.net/tmb_az_app/tracks-v1a1/mono.ts.m3u8?token=tmb_app_token_13579
 #EXTINF:0,Muz TV AZ
-#EXTGRP:Azerbaycan - TV 
-http://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/tmb-azerbaycan.m3u8
+#EXTGRP:Azerbaycan - TV
+http://51.210.110.78/11451/tracks-v1a1/mono.m3u8?token=1CCF01F2F16C
 #EXTINF:0,Vostok TV
-#EXTGRP:Azerbaycan - TV 
+#EXTGRP:Azerbaycan - TV
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 #EXTINF:0,Ayaz TV
-#EXTGRP:Azerbaycan - TV 
-http://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/AyazTV_400k.m3u8
+#EXTGRP:Azerbaycan - TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/360p/360p.m3u8
 #EXTINF:0,Mahni TV
-#EXTGRP:Azerbaycan - TV 
+#EXTGRP:Azerbaycan - TV
 http://stream.yayim.az/MahniTV/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0,ATV AZ HD
-#EXTGRP:Azerbaycan - TV 
-https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:0,MAX TV
+#EXTGRP:Azerbaycan - TV
+https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
+#EXTINF:0,KN TV
+#EXTGRP:Azerbaycan - TV
+http://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:0,Konul TV
+#EXTGRP:Azerbaycan - TV
+https://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/tracks-v1a1/mono.m3u8
 #EXTINF:0,Тест 1
-#EXTGRP:Azerbaycan - TV 
-http://str2.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8?
+#EXTGRP:Azerbaycan - TV
+http://goldenlink.live:80/DXML9QS/QTTQ7HS/63100
 #EXTINF:0,Test 2
-#EXTGRP:Azerbaycan - TV 
-https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/xezer-tv.m3u8
+#EXTGRP:Azerbaycan - TV
+http://r.faola.li/7635/index.m3u8?token=9wy1wDmEfB
+#EXTINF:0,Test 3
+#EXTGRP:Azerbaycan - TV
+https://str.yodacdn.net/qafkaz/index.m3u8?
 #EXTINF:0,TRT 1
 #EXTGRP:Turkiye - TV
 http://tv-trt1.medya.trt.com.tr/master_720.m3u8
@@ -109,7 +121,7 @@ http://185.234.111.229:8000/play/a01x
 http://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_3_750/playlist.m3u8?
 #EXTINF:0,Star TV
 #EXTGRP:Turkiye - TV
-http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
+http://tinyurl.com/aleks-u-romki-47/6893/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0,Now TV
 #EXTGRP:Turkiye - TV
 http://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
@@ -121,7 +133,7 @@ http://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8?
 #EXTINF:0,A2 TV
 #EXTGRP:Turkiye - TV
-http://65.21.85.175:8000/play/a00f/index.m3u8?token=livetv
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:0,Haber Global
 #EXTGRP:Turkiye - TV
 https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8
@@ -161,9 +173,9 @@ http://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 #EXTINF:0,Power TV Show
 #EXTGRP:Turkiye - TV
 http://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:0,Setanta Sports 1
+#EXTINF:0,TV2
 #EXTGRP:Turkiye - TV
-http://s8.rafail1982.uz/1263/tracks-v1a1a1/mono.m3u8
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_720p.m3u8
 #EXTINF:0,Dost TV
 #EXTGRP:Turkiye - TV
 https://dost.stream.emsal.im/tv/live.m3u8
@@ -172,7 +184,7 @@ https://dost.stream.emsal.im/tv/live.m3u8
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
 #EXTINF:0,Eurostar
 #EXTGRP:Turkiye - TV
-https://mn-nl.mncdn.com/dogusdyg_star/live_1080p3000000kbps/index.m3u8?st=o7vt0vRk7WaQsQmmMUCIsA&amp;e=1776105844
+https://mn-nl.mncdn.com/dogusdyg_star/live_1080p3000000kbps/index.m3u8?st=o7vt0vRk7WaQsQmmMUCIsA&amp;
 #EXTINF:0,ATV Turk
 #EXTGRP:Turkiye - TV
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
@@ -184,7 +196,7 @@ http://185.234.111.229:8000/play/a018
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 #EXTINF:0,Россия 1
 #EXTGRP:Россия - TV
-http://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/russia1-sd/index.m3u8
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 #EXTINF:0,НТВ SD
 #EXTGRP:Россия - TV
 http://cdn.ntv.ru/ntv1_sd/tracks-v1a1/rewind-7150.m3u8
@@ -193,7 +205,7 @@ http://cdn.ntv.ru/ntv1_sd/tracks-v1a1/rewind-7150.m3u8
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 #EXTINF:0,Россия 24
 #EXTGRP:Россия - TV
-http://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/russia24-sd/index.m3u8
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:0,Тольятти 24
 #EXTGRP:Россия - TV
 http://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_TOLYTTI24/variant.m3u8?version=2
@@ -211,7 +223,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 #EXTINF:0,РБК
 #EXTGRP:Россия - TV
-https://online-video.rbc.ru/online/rbctvhd_576p/index.m3u8?e=e4&amp;t=MCcypF
+https://online-video.rbc.ru/online/rbctvhd_576p/index.m3u8?e=e4&amp;
 #EXTINF:0,ТВ3
 #EXTGRP:Россия - TV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
@@ -239,15 +251,21 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
 #EXTINF:0,Карусель
 #EXTGRP:Россия - TV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
-#EXTINF:0,Ani
+#EXTINF:0,МУЗ ТВ
 #EXTGRP:Россия - TV
-http://stv.mediacdn.ru/live/cdn/ani/playlist.m3u8
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:0,Vostok TV
+#EXTGRP:Россия - TV
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:0,Bridge TV
+#EXTGRP:Россия - TV
+http://stream.mcquack.net/318/index.m3u8#EXTINF:0,BEIDGE
 #EXTINF:0,Мульт
 #EXTGRP:Россия - TV
 https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
-#EXTINF:0,Nickelodeon USA
+#EXTINF:0,Bridge TV
 #EXTGRP:Россия - TV
-http://23.237.104.106:8080/USA_NICKELODEON/index.m3u8
+http://stream.mcquack.net/320/tracks-v1a1/mono.ts.m3u8?ads=1&amp;
 #EXTINF:0,ТНВ Татарстан
 #EXTGRP:Россия - TV
 https://user91229.clients-cdnnow.ru/hls/user91229_1_480/index.m3u8
@@ -269,24 +287,18 @@ http://iptv46.mcx-ix.ru:8077/nash-football/index.m3u8
 #EXTINF:0,Че ТВ
 #EXTGRP:Россия - TV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:0,Че TV
+#EXTINF:0,Матч ТВ HD
 #EXTGRP:Россия - TV
-http://iptv46.mcx-ix.ru:8077/che/index.m3u8
+http://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIA2/variant.m3u8
 #EXTINF:0,Победа
 #EXTGRP:Россия - TV
-http://93.84.115.174:10181/pobeda
+http://tinyurl.com/aleks-u-romki-47/2003/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0,НТВ сериал
 #EXTGRP:Россия - TV
 http://cdn2.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
-#EXTINF:0,МУЗ ТВ
+#EXTINF:0,НТВ Хит
 #EXTGRP:Россия - TV
-http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
-#EXTINF:0,Vostok TV
-#EXTGRP:Россия - TV
-http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
-#EXTINF:0,Перец
-#EXTGRP:Россия - TV
-http://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
+https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
 #EXTINF:0,NatGeo Wild
 #EXTGRP:Россия - TV
 https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
@@ -307,7 +319,7 @@ http://mfe01.cliptv.az/dash/Oxota_i_Ribalka_SDkjk467.ism/playlist.mpd
 http://194.143.148.28:8080/Nauka20/index.m3u8
 #EXTINF:0,Galaxy-Тайны галактики
 #EXTGRP:Россия - TV
-http://iptv.itv.uz/hls/live/t/ltoj2X-Ihouezh1Gvb4Xxg/e/1767599695/1472/index.m3u8?ip=213.183.53.193
+http://195.26.83.96:7007/play/a00j/index.m3u8
 #EXTINF:0,Индийское кино
 #EXTGRP:Россия - TV
 http://188.113.190.12/329/index.m3u8
@@ -316,7 +328,7 @@ http://188.113.190.12/329/index.m3u8
 https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 #EXTINF:0,Bollywood TV
 #EXTGRP:Россия - TV
-https://stream8.cinerama.uz/1144/tracks-v1a1/mono.m3u8
+https://dmi3y-tv.online/hls/CH_BOLLYWOOD.m3u8
 #EXTINF:0,Русский роман
 #EXTGRP:Россия - TV
 http://193.25.8.59:8000/rusroman
@@ -334,7 +346,7 @@ https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1237/tracks-v1a1/mono.m3u8
 #EXTINF:0,Еврокино
 #EXTGRP:Россия - TV
-http://31.148.48.15/Evrokino/index.m3u8
+http://176.118.197.101/Evrokino/index.m3u8
 #EXTINF:0,Киносвидание
 #EXTGRP:Россия - TV
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
@@ -346,19 +358,22 @@ https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:0,Любимое кино
 #EXTGRP:Россия - TV
-http://130.193.73.10:8937/play/a037
+http://31.210.208.171:8080/lubimoe_kino/index.m3u8?token=+W2MSER
 #EXTINF:0,Amedia 1
 #EXTGRP:Россия - TV
 http://sc.id-tv.kz/A1.m3u8
+#EXTINF:0,Мосфильм
+#EXTGRP:Россия - TV
+http://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIA2/variant.m3u8
 #EXTINF:0,TV1000
 #EXTGRP:Россия - TV
 https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-#EXTINF:0,Мосфильм
+#EXTINF:0,1 HD Music Television
 #EXTGRP:Россия - TV
-https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-3k_v5.m3u8
+http://176.118.197.101/1HD/index.m3u8
 #EXTINF:0,Yurd FM
 #EXTGRP:Azərbaycan Radio
-https://restreamer.livetv.az/memfs/a6cecb21-e17c-4f32-8854-0b72d57211d8_output_0.m3u8?
+https://icecast.livetv.az/yurdfm
 #EXTINF:0,ATV Radio 106.3 FM
 #EXTGRP:Azərbaycan Radio
 http://stream.atv.az/WebRTCAppEE/streams/517878792239218486180700.m3u8
@@ -373,46 +388,46 @@ http://str.yodacdn.net/radio_respublica/tracks-a1/mono.m3u8
 http://s14.myradiostream.com:30454/listen.mp3
 #EXTINF:0,İctimai Radio 90 FM
 #EXTGRP:Azərbaycan Radio
-https://str.yodacdn.net/radio_ictimai/tracks-a1/mono.ts.m3u8?
+https://stream.itv.az/rtmp:/radio/chunks.m3u8?
 #EXTINF:0,Naxcivan Radio
 #EXTGRP:Azərbaycan Radio
 http://str2.yodacdn.net/naxcivanradio/tracks-a1/mono.ts.m3u8?
 #EXTINF:0,Beynəlxalq Radio
 #EXTGRP:Azərbaycan Radio
 http://str.yodacdn.net/radio_int/tracks-a1/mono.m3u8
-#EXTINF:0,Medeniyyet TV
-#EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09k
 #EXTINF:0,AZTV
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09i
+http://lb.wisp.cat/lb0/AzTV_AZ/video.m3u8?token=XADgTofZr
 #EXTINF:0,ictimai TV
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09l
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YPYAYTZV9TYE5V/32206/index.m3u8
 #EXTINF:0,Xezer TV
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09n
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YPYAYTZV9TYE5V/32210/index.m3u8
 #EXTINF:0,ATV Az
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09m
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YPYAYTZV9TYE5V/32211/index.m3u8
 #EXTINF:0,Space TV
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09p
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YPYAYTZV9TYE5V/32207/index.m3u8
 #EXTINF:0,ARB TV
 #EXTGRP:Azerbaycan копия 2
-http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
+http://gr.online24.pm/play/51703/BAN0020F5FE1104/video.m3u8
 #EXTINF:0,ARB  24
 #EXTGRP:Azerbaycan копия 2
-http://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-24.m3u8
+http://gr.online24.pm/play/51702/BAN0020F5FE1104/video.m3u8
 #EXTINF:0,Baku TV
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09t
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YPYAYTZV9TYE5V/16047/index.m3u8
 #EXTINF:0,Real TV
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09u
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YPYAYTZV9TYE5V/32208/index.m3u8
 #EXTINF:0,CBC AZ
 #EXTGRP:Azerbaycan копия 2
 http://176.65.146.189:8701/play/a09g
+#EXTINF:0,Medeniyyet TV
+#EXTGRP:Azerbaycan копия 2
+http://176.65.146.189:8701/play/a09k
 #EXTINF:0,Dunya TV
 #EXTGRP:Azerbaycan копия 2
 http://176.65.146.189:8701/play/a09r
@@ -424,547 +439,7 @@ http://176.65.146.189:8701/play/a09x
 http://176.65.146.189:8701/play/a09q
 #EXTINF:0,CBC Sport AZ
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a09h
-#EXTINF:0,AzNews
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YPYAYTZV9TYE5V/32011/index.m3u8
+#EXTINF:0,AzTV UZ sinerama
 #EXTGRP:Azerbaycan копия 2
-http://176.65.146.189:8701/play/a0a6
-#EXTINF:0,Idman AZ
-#EXTGRP:
-https://edge02.odtv.az/o7/idman/playlist.m3u8
-#EXTINF:0,Vostok TV
-#EXTGRP:
-http://str.yodacdn.net/tmb/index.m3u8
-#EXTINF:0,Muz TV
-#EXTGRP:
-http://213.239.195.222/azerbaijan/muztv_1801/chunks.m3u8?
-#EXTINF:0,AzStar
-#EXTGRP:
-http://live.livestreamtv.ca/azstar/azstar/playlist.m3u8
-#EXTINF:0,Qafqaz TV
-#EXTGRP:
-http://str.yodacdn.net/dunya/index.m3u8
-#EXTINF:0,Hadi TV
-#EXTGRP:
-https://live.ishiacloud.com/hls/1d6e10dc-7bfc-4abb-9bb3-0dfe80b3d7df_720p.m3u8
-#EXTINF:0,Turan TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1539/mono.m3u8?
-#EXTINF:0,Könül Tv
-#EXTGRP:
-https://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/chunklist_w1496688113.m3u8
-#EXTINF:0,Qəbələ
-#EXTGRP:
-http://cdn.troya.one/ch1539/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxwFDDGcI-2dkUfI6N2zlVpz__FR9rfOYhb0-RZzwqKU
-#EXTINF:0,NatGeo Wild 
-#EXTGRP:
-http://pcegnuxb.megogo.xyz/iptv/TZVYWDA3L2TXRE/133/index.m3u8
-#EXTINF:0,Kanal S
-#EXTGRP:
-http://str.yodacdn.net/kanals/index.m3u8
-#EXTINF:0,ATV Test
-#EXTGRP:
-http://str.yodacdn.net/atv/tracks-v1a1/mono.m3u8?
-#EXTINF:0,Xazar Test
-#EXTGRP:
-http://pcegnuxb.megogo.xyz/iptv/TZVYWDA3L2TXRE/2199/index.m3u8
-#EXTINF:0,CBC sport2
-#EXTGRP:
-http://epvzzr4d.ottclub.xyz/iptv/5FRTASC825NL7B/2193/index.m3u8
-#EXTINF:0,TR: Bein Sports 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1424/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3TN2PSnHKoVtKCxuQSFfJ0f64SO875pT5LRsLrF0BlO
-#EXTINF:0,TR: Bein Sports 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1425/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwmZvXlLD7JDICgcXm2pwd9hB3fXRK34XbVu6qXovzob
-#EXTINF:0,TR: Bein Sports 3 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1426/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8qD6-_JQJqBOW-xZgQeXY0Mdiu4cd9runhXk2TvOjN2
-#EXTINF:0,TR: Bein Sports 4 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1448/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwNN04VZh5BzwE_O43PAcVx2Bq822v031Ia5eb-w9TH6
-#EXTINF:0,TR: Bein Sports MAX 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1449/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1VVYRFMi0XhtNm2J54xUNMcwCcYnKqRXvL6dk-U5Zlv
-#EXTINF:0,TR: Bein Sports MAX 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1450/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5xw3meodBbZvuPAnxQDWNl_gJPcvMxqT9KiSo9jSi6D
-#EXTINF:0,TR: Eurosport 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2481/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5uIwu30giwe9XcjOSGqYd7X22O3-_7_PKs-UH8lYuTJ
-#EXTINF:0,TR: Eurosport 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2482/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhyYYjF2ey2s3yaEnwhYBp9oHP7_Tv1NerLK7LCNrstRT
-#EXTINF:0,TR: S Sport HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1397/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_9tbANJQ9Qx-clC1Dx4b3NlQBljaRz8k-N-pKvPTQ2I
-#EXTINF:0,TR: S Sport 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1398/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh20JszRvnfws-JrSFCPkdh0yOdjvGoVtfbh0p2Jo3oVV
-#EXTINF:0,TR: Spor Smart HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1408/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh52lxPII9eubxRLqIoo6phvsAWxwSada_rbn6BJ6wgNa
-#EXTINF:0,TR: Spor Smart 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1784/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh6W51su6OLqd50ILePt1rK98rz0TfIMM4izYrwxRIT9Q
-#EXTINF:0,TR: TRT Spor HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1416/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1Jx5YwNuA23FG2fmJmKjD0NqmQMUOeK-3J1PVFhlL81
-#EXTINF:0,TR: Tivibu Spor 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1451/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhzp8CKB45bGpysGY839_gnV9JHO6hu_HlVAiuapmrOlP
-#EXTINF:0,TR: Tivibu Spor 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1452/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhzi27pb-ONWnHzpyTEgDL3nnxyzTgNh2h6FUugqKhnX1
-#EXTINF:0,TR: Tivibu Spor 3 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1453/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhzW4ArxIVHVf3xDjdIiJinds0lLj0IVM1JTJLLuLM2ie
-#EXTINF:0,TR: Exxen 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1994/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhwq_8sNGuaTBRYphPOXO9HS7xnLdU2o7sVMjbiwUcTRd
-#EXTINF:0,TR: Exxen 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1995/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8x_qifbqVxPX3_8o9_fkQ2-E7Ph2Bhoyx4siXvzg-ze
-#EXTINF:0,TR: Exxen 3 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1996/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxinMT-IQW2evrgiyfKqfkpfB7yGAMeWFDQoSL6c8QEp
-#EXTINF:0,TR: Exxen 4 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1997/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5TSuV_ljwfMrQXNuLz0PwBn7VnKclkG1RiKzTSuntOe
-#EXTINF:0,TR: Exxen 5 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1998/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_r4AmMTeY5lI67-Fm-J2ViLgRuw8gzNgH1-9ZxAw6wS
-#EXTINF:0,TR: Exxen 6 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1999/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhy9K0qHGdi7AsSY3Yr1FphvssRYKxbOtYfhFtLZvL2X3
-#EXTINF:0,TR: Exxen 7 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2000/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhz6plZQK0fM0zlXHAnzxi9c00AGc1T6Cf5hQin2WiOOj
-#EXTINF:0,TR: Exxen 8 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2001/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh0IV63L9IR2BiyGjzabl3638eFxOwzs5JUumr3x_yiKa
-#EXTINF:0,TR: 360 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1353/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5qFNobqtci4WfnnjugQSwQsmBoFYGtX9Ah53OSf5zF_
-#EXTINF:0,TR: A Haber HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2469/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3p0OjrIqXfGqqoYaGzlmO-jb3Ofw0cVxWqZl5opdowv
-#EXTINF:0,TR: A News HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2470/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_BGDuRPPNCDgQAoIVUiJs_sBcFy56xRq1GF2M27WIKn
-#EXTINF:0,TR: A Spor HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1354/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8TnrCEP9KbsPAuOg6kTECMZdBfupRL5A4YUgouvTBTG
-#EXTINF:0,TR: A Para HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2471/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5-XJstZJOk0zwElecMfArHL0GsoiMdlA3zARo3X4nbY
-#EXTINF:0,TR: ATV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1356/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh4LjmVVBoLxhctDTWfEn4XTW1SSbnWvFvCY3La_Trtm9
-#EXTINF:0,TR: A2 TV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1355/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhyZvg0RjM7QaqBGtf_VZ-A0bJlLNR0P-5PsMqS1VFeuQ
-#EXTINF:0,TR: Akit TV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2472/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhwh6NuZN17nL-AoFbOF_4CEknDc71b15dL5CzZFLNibA
-#EXTINF:0,TR: Beyaz TV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1454/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-BsY5utLTumhc07OX4imTdjMx35CrhM6N0Sy17r3aHw
-#EXTINF:0,TR: Baby TV
-#EXTGRP:
-http://cdn.troya.one:80/ch2473/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhyJv6d02xBeG1mauEJLDJ-qBelgmdYvw6h8j_89zRwQv
-#EXTINF:0,TR: BluTV Play 1
-#EXTGRP:
-http://cdn.troya.one:80/ch1460/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhzGkW7Qa3G6vbWCTSf1AoeV6fLLQhHAMYJw9BxYZrJfp
-#EXTINF:0,TR: BluTV Play 2
-#EXTGRP:
-http://cdn.troya.one:80/ch1461/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwbnUaA8kUWi_CnzHpggIu3Z0LLFA3NJ2_Mp--6ro5Ve
-#EXTINF:0,TR: Bloomberg HT HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1370/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhw85WQe-dyR7vMw8uzSmANC9blywt_o6HEpLCS8-4BRO
-#EXTINF:0,TR: BBC Earth HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1357/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh0gc_rSW5gGxX7dti7JKncyEKP9mXq-FjQQO2tyVbm6T
-#EXTINF:0,TR: BBN Turk TV
-#EXTGRP:
-http://cdn.troya.one:80/ch2474/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhya1p_d8rm5PMqhPB5ufwjW8Yx_1Fw3DSsACVZfAMoZa
-#EXTINF:0,TR: Bein Gurme HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1358/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9Y4_k8Tu9qpc-6WPEQLG8S9VzeBv4I5dGQ52jo5ycnI
-#EXTINF:0,TR: Bein IZ HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1360/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-hg9T78rpWOJwax8TTjutvwFzG5chqkMFcJvcOZINLd
-#EXTINF:0,TR: Bein Movies Action  HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1352/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhzuji4Kjs_bpOgCM_GsyLRveYSpcmuLg66wR62kphJ1R
-#EXTINF:0,TR: Bein Movies Action 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1361/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh7tMU8iLY9RlbDEVKv_vxNxgn8dqpqwdIXRgKz2kdoaB
-#EXTINF:0,TR: Bein Movies Premiere HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1365/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhzJkqQwk56podOuKBCwaeT9hM0p1gCfZNAdlu02H8WPo
-#EXTINF:0,TR: Bein Movies Premiere 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1364/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_NkULoL8ajLTSi0rIe49JmgUzcbIa4dGXAr3HLTM8Qs
-#EXTINF:0,TR: Bein Movies Family HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1363/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwJvCR8TqZpXURxkJ-qdTUH3rtdN5nAQP-8rds9gByDC
-#EXTINF:0,TR: Bein Movies Stars HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1366/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh0-oa_pj8WehPOYn40oCgEZDvfbWELuV6bteyRbeh4PF
-#EXTINF:0,TR: Bein Movies Turk HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1367/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhwm2Z34oIO9Ge56mOxhU1ltCGqc725FQy65doswmz3Zq
-#EXTINF:0,TR: Bein Series 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1362/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9EPUZBChrr3T5IvDWNaX4qHX9uV2eLVKKz7iBwUUisx
-#EXTINF:0,TR: Bein Series 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1369/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_Wt7VWuXaA85T9EFS0guvQhq7m68rvXbFZ4hBC2lvGp
-#EXTINF:0,TR: Bein Series 3 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1368/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh96JyrK9OrIKFi1h-98cwAYa9XgIH-DDBrx0tBLQn-oi
-#EXTINF:0,TR: Bein Series 4 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1372/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwwlrPfYfR8tyFZLM4Q51--fjtAu0Bd-_RBq6LjqEyqa
-#EXTINF:0,TR: Bein Box Office 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1393/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhyBG9nyXik5GVY8SwQVW7y41WjQjJhwTtMqD9uBZUc4E
-#EXTINF:0,TR: Bein Box Office 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1392/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5rcAc6sLsCHqxa8vVJ4vON5m8gc6nxe-7_XfBelEcrC
-#EXTINF:0,TR: Bein Box Office 3 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1447/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3SaTEKwxTmiBas0gYebRyS4CdkqB4ywe2H_jNB4pqyY
-#EXTINF:0,TR: Bein Sports Haber HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1351/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8WDE9oNw-eGH46zKA4t9KtDlWH657cP4rnQFPyGRaER
-#EXTINF:0,TR: BRT 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2477/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxgfNjPO8SKPaFZbRZ0RqWl_xCJoiHy4OG4N0kKVktTd
-#EXTINF:0,TR: BRT 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2478/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3PnuX9dKek3OLpB-gPq7Qe2HYmH6kctUmpktUQaBN0e
-#EXTINF:0,TR: Benguturk
-#EXTGRP:
-http://cdn.troya.one:80/ch2475/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh6tkKbCG1Zy3mvmlg6xHybf6_79Ku2IKFWW50pXsPyoe
-#EXTINF:0,TR: Bizim Ev TV
-#EXTGRP:
-http://cdn.troya.one:80/ch2476/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh36zPbyJMzapfhxhVUNx03eWDZrBcs3WcysgEE8jQCzp
-#EXTINF:0,TR: Cartoonito
-#EXTGRP:
-http://cdn.troya.one:80/ch1349/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3s3tpSDtxhiePC7bkSh58YPqc6mk6nrhCh3f2g9Reaq
-#EXTINF:0,TR: Cartoon Network
-#EXTGRP:
-http://cdn.troya.one:80/ch2479/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh26Lxzu3i69T_RkaaF1SUr9ZrydPvQ_qLL1clQj7wST6
-#EXTINF:0,TR: CNN HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1371/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-8mfP6ERq77zf7RHcblQ9eHPjOZz1eai5Rs2rA_Vbck
-#EXTINF:0,TR: Da Vinci HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2480/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8fK-VV7R_0bB4YgEqoXU0fNhmpJmtyLk1uysj8uSSYe
-#EXTINF:0,TR: Discovery Channel HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1373/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5xFy550dg8Yph9QhJH77cGeqLo9eF-rRMZz_CPRKiZX
-#EXTINF:0,TR: Discovery Science HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1374/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh39e9-jthTFRtiPYs87sHfMoCUFyLKQ-vzCjvuXV4-E2
-#EXTINF:0,TR: Discovery ID
-#EXTGRP:
-http://cdn.troya.one:80/ch1463/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxvGoUyiNmgNvgWF3Xf2QVOKEJrsvBcVOjiT7kQw5GfG
-#EXTINF:0,TR: Disney Channel
-#EXTGRP:
-http://cdn.troya.one:80/ch1375/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh6muFwCwkbWc4BvhDbbctter6Dd_M0RzQP3LwXbmUMIs
-#EXTINF:0,TR: Disney Jr
-#EXTGRP:
-http://cdn.troya.one:80/ch1376/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh26Ex7zniEube9CvOm_mhUa335yhK-g9NaibELs7tcVs
-#EXTINF:0,TR: Dizi Smart Max HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1377/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh96T6kCo9gRI1e7AmDkAxyucNioU9pF6XK9A5kW_my2U
-#EXTINF:0,TR: Dizi Smart Premium HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1782/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxGM6Bwlri7Vxjs1TTutoDBFrfI-E9xlprw_XG8QF_lN
-#EXTINF:0,TR: Dmax HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1378/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwbJ06Nq6NQmDNYZXaGkheFw2SkYrN2yX2q-gy1dFeRr
-#EXTINF:0,TR: DocuBox HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1379/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh64f7p8PqlrJGg0i1MBtl-Vxyqs6jtaHdDwXzRYzhiPt
-#EXTINF:0,TR: Dream Turk
-#EXTGRP:
-http://cdn.troya.one:80/ch1380/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8gM5qcWfhGP1fOv_fb59daVzoPnPneVe-TCsAMxdhPx
-#EXTINF:0,TR: Edge Sport HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1383/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh05hX01kMYaLg5EmM7LnkrOjxwYLfKyiMnnXPvlaWJje
-#EXTINF:0,TR: FB TV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1382/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwwKq_agM9doTiSLo-kILRA7yHIWGXDjm-cK7WL4fWRP
-#EXTINF:0,TR: FilmBox HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1384/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh4lu9E7o3o1l7gcmWWmIEFiVzHrEUQz2fiHHrg754VlG
-#EXTINF:0,TR: FOX HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1385/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1b-W426HUELE7MWDuu1yGlTVKyv8L7lYOeEYL62cl1c
-#EXTINF:0,TR: FTV UHD
-#EXTGRP:
-http://cdn.troya.one:80/ch1456/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5cq1G7NQzwXm_l3GKuQjvy6_f110Jkcrj5bkE2vqZhf
-#EXTINF:0,TR: FX HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1468/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh2dj9o4LOumehkr1POqLzw8TMaUMIplrgtEoVJcAiTw3
-#EXTINF:0,TR: Halk TV
-#EXTGRP:
-http://cdn.troya.one:80/ch2483/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxVio5jY-lXC-BvEfcwvQEfIuoCUb6fHJmuMorvnbumz
-#EXTINF:0,TR: Haber Global HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1386/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_Jn8Pxr1GiOs_ZPk8yENBfH2FX4fhq5H40wBJuOEqHo
-#EXTINF:0,TR: Haber 61
-#EXTGRP:
-http://cdn.troya.one:80/ch1346/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh7sJLRTsvuaYBBMNrqnLe9Ca9wdv1ryDbNU6QoijrDBJ
-#EXTINF:0,TR: Haberturk HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1387/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh0vQjlGAI2oVsA7yOxxm1feXh-0EeKlKkvojy5hxptwT
-#EXTINF:0,TR: History HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1783/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5fzPT4E37QyukFD94YCxR8ASd7kS1fcp0fJfCQfuDTo
-#EXTINF:0,TR: Kanal 7 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1388/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhyDz53GwW1lWLAwka8p_GfIEwFIMI38xOpZ0-SeVIxRW
-#EXTINF:0,TR: Kanal D HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1389/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1ia5dmSydkQklEVhJpvR58i3rrpVpghNF8OUxAoLiHP
-#EXTINF:0,TR: Love Nature 4K HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1547/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxG3g0yBP-acRcu3KyDVJoZLrZahMhIaaBWx1WAVxQGJ
-#EXTINF:0,TR: Minika Cocuk
-#EXTGRP:
-http://cdn.troya.one:80/ch1390/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-9gKSXaLcvDMFK-WPpyisZH6gbi6px8ud7uVDFMw3d-
-#EXTINF:0,TR: Minika GO
-#EXTGRP:
-http://cdn.troya.one:80/ch1391/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh61X0V3C6G3UuK3SFINepr7QsOsCQtxDQcmIvqvXXfcc
-#EXTINF:0,TR: Movie Smart Turk HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1394/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3X_WCx7PtT8D78k9LKOrpwCcNiF0Ydil4Rwr3QnAhAP
-#EXTINF:0,TR: Movie Smart Classic HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1529/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhz9kDFafvSIFKGgrCLHUUi4U446Df-jVUtny1pfM4plT
-#EXTINF:0,TR: Nicktoons
-#EXTGRP:
-http://cdn.troya.one:80/ch2484/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8biJdjtGVwYxRnmUkNKupUUx9AzZILxl2cS1lW4sS1f
-#EXTINF:0,TR: Nr1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1465/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh25h7BqVlP8dxc2CVmhH4uiMTW1-FP2BL2TVXy0KVyAY
-#EXTINF:0,TR: Nr1 Turk HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1467/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhzv30isAss6lcD11OTNXVt4k-sD0LxzSfH6wX7igq5Ov
-#EXTINF:0,TR: NBA TV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1395/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9PKu2FAmngHLv4KE_EryfLPu8xdCUbUDuVPoWPgx1HO
-#EXTINF:0,TR: NTV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1396/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwxIIqXq01Z2Dv2Fnd9QliBwdpB7VM85lSc0k2nedInx
-#EXTINF:0,TR: Nat Geo HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1350/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-O5VCe4UbrwbkXIvU2Lq4g4LlZACUQWdjwqj9s1h9ys
-#EXTINF:0,TR: Nat Geo Wild HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1462/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh91G596Z6zGoLlwEZtYPpdz0YAdhI6TpsrJMBgCx9R12
-#EXTINF:0,TR: Power Turk HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1466/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9bGDEBNlNvHgs9Gh3-ecjgTKV1UsQ3O_OF3d1ndztGk
-#EXTINF:0,TR: Show HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1399/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwZCMfsFxu4n4lsYUASBnKFzSthas5C7Kd66VktSh97W
-#EXTINF:0,TR: Show Max HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1400/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxsgaCg984qOBLGQcyG_0Qn7QLyavIK_4OUjQQuVpFxX
-#EXTINF:0,TR: Sozcu TV
-#EXTGRP:
-http://cdn.troya.one:80/ch2485/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9uoggp6HdIa6nUQEObO9eZDN6cArUZvcIHfulKQptQs
-#EXTINF:0,TR: Sinema TV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1526/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh2Rz8sIxD68_zigJt6GtErZIzn4VYTPgUiHgSKAnDoZd
-#EXTINF:0,TR: Sinema TV 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1527/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxuACw4mdU4Iq-7dw_-DvltWXl5Esx37Irhv898P8Xeo
-#EXTINF:0,TR: Sinema 1001 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1401/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8A6HtQWsISRS-G0yrIrgx3kCMYmbVXwzLO4LfCGu5UK
-#EXTINF:0,TR: Sinema 1002 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1402/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_lx7ETb4akwaOYmg0iaxGwhlJyv6dh8scSuY56rnAl0
-#EXTINF:0,TR: Sinema Aile HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1404/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-LeGF46DY1MGzDIChu7zxtv1-9CNIcIdYrfFouPcQez
-#EXTINF:0,TR: Sinema Aile 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1403/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9Ewxs37qWZUfx7gt_RoDVibnVx3inuk0EMqqwWbhTUD
-#EXTINF:0,TR: Sinema Aksion HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1459/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh7ZHidDR7bdnDSXfKAt3tH69uZa5BKvo63K2EKHv2icS
-#EXTINF:0,TR: Sinema Aksion 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1405/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh6a-fqny6Haq19YgyTq8R9q-7AmuQpQfuSCbpaqjTYXh
-#EXTINF:0,TR: Sinema Komedi HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1407/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3L7Vye1D5xtv4F-hzpA6O2yXfH8QVEOhHuuwy3jrWDa
-#EXTINF:0,TR: Sinema Komedi 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1406/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxYrjs_TPnOPIFDJMeYmZULFyn_j5tX4dS4AZg7RWv2r
-#EXTINF:0,TR: Sinema Yerli
-#EXTGRP:
-http://cdn.troya.one:80/ch1457/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9L86pErASOsWO_OGfowzmQAkxVwEg8upXeesVdSs_8S
-#EXTINF:0,TR: Sinema Yerli 2
-#EXTGRP:
-http://cdn.troya.one:80/ch1458/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhx0lFn-NzYaJa6UflQ8WJXbUzDZPckirY_pHkFSX-7t7
-#EXTINF:0,TR: Star TV HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1409/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhwk1ZCSSy7iQFrlvwNtvt6vdYtNWdBf8nx2sR50yaZSo
-#EXTINF:0,TR: Tgrt Haber HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1464/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-ZQUA7h1u_C5H4NELjx0ABr31ny5k1op518Q8wKrPaE
-#EXTINF:0,TR: Tele1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2486/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh6NMnqFVp9HLYkWumxKZJCDBew3L3HhLg4LxRTJdhWn_
-#EXTINF:0,TR: Teve2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1410/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh4CjjLiHCRj9wviO6FpO1ioCqyRRDOP0bCheh6nmL0JB
-#EXTINF:0,TR: TLC HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1411/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1ZHoYyVYLdD7BR4LkuPVzdYAblZAGZy-Al_zdQDeZTN
-#EXTINF:0,TR: TRT 4K UHD
-#EXTGRP:
-http://cdn.troya.one:80/ch1455/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh2b8AyeRPRBZGI0sLAS_8dI_oBuVQUmGYKuqoLdSv9-L
-#EXTINF:0,TR: TRT 1 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1419/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1aXCrIJP_M8b9ELz71tJsMWr4w0fhDeWhL-m0ki0_7k
-#EXTINF:0,TR: TRT 2 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2487/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh6hSg3Bi-iAhBYf2lqo6dzQCVgzrRiWUktRVFMjwAeed
-#EXTINF:0,TR: TRT 3 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch2488/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5pqfz_V9086xVmAc7doMnIo5g0Wpdkkssa6jeJTDE5q
-#EXTINF:0,TR: TRT Belgesel HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1412/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh7ceRJ_ydQ7Jypi3CDW3D8kKEZ1Y8D8EAI2jKsDwYtpj
-#EXTINF:0,TR: TRT Haber HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1414/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxiDFzLLW6IwFQ36aCZOJwwuN_NJBoCng3mEBWg2AwyZ
-#EXTINF:0,TR: TRT Muzik HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1415/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1QpHv-uliergJPJdKa2TGJ_fVp4ivyy1LfHwVO7k_9_
-#EXTINF:0,TR: TRT Turk HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1417/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh0814bTeB_QoMMlrLpxM0h1mNULYl5zFtpl3MyaRlTyC
-#EXTINF:0,TR: TRT World HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1418/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh0vTnHijrzgT1jRPqI-nFRy_eOLdfP6jyv2o25CrTxOw
-#EXTINF:0,TR: TRT Cocuk HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1413/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-WVBqNODON_WpsltWQmPQe3iJdt2dB2EQf-KLwCZigq
-#EXTINF:0,TR: TRT Avaz HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1359/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhz3bJzFRm_LgSSNdhX6iMQ52fesK1lix9BTGCLPK7ANK
-#EXTINF:0,TR: TRT Kurdi HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1347/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1Qa5OE2WL7GdppZdTYJvSw48W8IabHRokdnjX5IxEuu
-#EXTINF:0,TR: TV 100 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1420/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_oabCh3p5Fz3-FKryeOdHn5VmceJ4coaDs0YsiqZH9r
-#EXTINF:0,TR: TV 4 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1421/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhzRRLDyDumksaW_8vZtl1MGl8k44ihlRZcKheLZIdc-T
-#EXTINF:0,TR: TV24 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1422/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwlX2mYFe_ZkB88Qqpeh8KK14f42cGm1Og4_Zj-QP123
-#EXTINF:0,TR: TV8 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1423/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1qDq3-Sl1Ch5FycEuxGwEmJS2Csf0vwWuimzVsATMt1
-#EXTINF:0,TR: TV 8.5 HD
-#EXTGRP:
-http://cdn.troya.one:80/ch1348/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8mtoSgmWaHyWE1WHWJ3B3FS-zzO_enSIH7oru9on3Z-
-#EXTINF:0,AZ: AZ TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1531/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5i3r8YiMGXvCl5thJgMXODRAk7EF-fbSjIdpBuxUs8b
-#EXTINF:0,AZ: Ictimai TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1535/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_OG-r3KfufSTjhd7d1m5pLLMphig7mFAfZUUMgqrlS3
-#EXTINF:0,AZ: Xezer TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1539/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh6L98ntjLi-jLi-Zw8Nsa-gIGSK9Lx7P_6R-3IINPcc6
-#EXTINF:0,AZ: ATV
-#EXTGRP:
-http://cdn.troya.one:80/ch1530/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh_1mMa71qnSXzgQOkp6x7Fj3fADxVAh0y_1PvyuIEtRD
-#EXTINF:0,AZ: ARB TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1541/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3sYppP-Z95BmJwNaRYeLUmB8QiMDQTihriqQwzsK1mn
-#EXTINF:0,AZ: Space TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1538/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3NqOSwGu-8vDVZ1MxeJMtCb7XrrrYVDA4kDtQhcaF2j
-#EXTINF:0,AZ: ARB 24
-#EXTGRP:
-http://cdn.troya.one:80/ch1540/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh72rAHpi2Zy5vCrSVBGq8jQTKHNM-uImndnNuSg_Bqhy
-#EXTINF:0,AZ: Baku TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1695/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh4KnvJpfDG6Kz1MUCOsbvRfXyEfoUPhaPeqIFbgQbvNK
-#EXTINF:0,AZ: CBC
-#EXTGRP:
-http://cdn.troya.one:80/ch1533/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhxQ2l1mnLg0h44nkY1aC9WfAGTvrrBFIR0c1onhrzCCy
-#EXTINF:0,AZ: Dunya TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1542/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh3tBMuPqIhApCZoO03qoZ4bGKz2VFXMVayvOBr3JSTby
-#EXTINF:0,AZ: 9 Волна
-#EXTGRP:
-http://cdn.troya.one:80/ch1696/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9Qh2Rup0z-Gfe2un-n8MbVzrIRMi7vPl6AbHCvyt1aZ
-#EXTINF:0,AZ: Aznews TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1699/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh0htUyZzxOc-cgaXHaTqHNK6PBTFqdNmy9QqsYCEuJw4
-#EXTINF:0,AZ: ARB Kepez
-#EXTGRP:
-http://cdn.troya.one:80/ch1694/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhw4vjT2ACkYC3kufl1PsjOJg_VqJVGjz9CppQSmUCzJ9
-#EXTINF:0,AZ: ARB Gunes
-#EXTGRP:
-http://cdn.troya.one:80/ch1532/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh24BD8-CIWVwl4fz8JONwWjNrAxIsgVPA7iMG7gS7Hqr
-#EXTINF:0,AZ: Gunaz TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1698/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh19F8NDDzlJBfIKFDirA8KCO-htO4kBH1PyTw1WXUZb1
-#EXTINF:0,AZ: Idman
-#EXTGRP:
-http://cdn.troya.one:80/ch1536/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh7x9vkLqZUzXe-G0DSfOAgjvWMkjdb5xMAQOBaQdDGxP
-#EXTINF:0,AZ: FTV
-#EXTGRP:
-http://cdn.troya.one:80/ch1693/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhyamNgJVf3CnQtEegTZG9AfoAoZ8NkTkjEXbjV28a-BF
-#EXTINF:0,AZ: Konul TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1701/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1rECEdDjoNaI4s4A0OcQxH7iFVqFCnUcz5vCy-Kmj2_
-#EXTINF:0,AZ: Live TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1737/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhw71E5Uh4zFujwE9uq7b1FIMh2Oq8Ls1T_l6-wkPWds4
-#EXTINF:0,AZ: Medeniyyet TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1537/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh6fHBc0WlaX8BlH273bOO_Qtl2v58AlCJvq5f6_bKMpy
-#EXTINF:0,AZ: Umid TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1697/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh1PkvPKhXuyCGdNo20W0g8Q8Et1e7WCJvo3NIf5axEvI
-#EXTINF:0,AZ: Naxcivan
-#EXTGRP:
-http://cdn.troya.one:80/ch1692/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh7NgF-byFfASyi8GE1yqa_M2fp5g-dSizS00ys7TT0Pc
-#EXTINF:0,AZ: Real TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1543/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh8SPbx5Su5aaTDF51TvJEDsb6L4vAby8O9Rogjm7tiHu
-#EXTINF:0,AZ: TMB
-#EXTGRP:
-http://cdn.troya.one:80/ch1704/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh-tGTfsCAwk-9bXyS2p0k2ZmtoY8zErX0KlMk1OCPqPm
-#EXTINF:0,AZ: Kanal S
-#EXTGRP:
-http://cdn.troya.one:80/ch1528/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5BKiXwe6BQj9w_9NXxfeTXto4RVKr5iq2In41WtmRm1
-#EXTINF:0,AZ: Muz TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1703/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh9AJMeFXC64rVl2Sdw8rIkEIwQkjFXgEYbuTziIzjwlh
-#EXTINF:0,AZ: Восток TV
-#EXTGRP:
-http://cdn.troya.one:80/ch1736/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uh5y1Tt7PL1USj8H0J1ZSNNbfAGGOMKn7p5dfKxM1hdEL
-#EXTINF:0,AZ: Show Plus
-#EXTGRP:
-http://cdn.troya.one:80/ch2557/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_Uhwnxbhu6S8UvJlcRkoKCB3m5MrFfHUuTZ5ao99CA2lBq
-#EXTINF:0,AZ: Ismayilli TV
-#EXTGRP:
-http://cdn.troya.one:80/ch2556/mono.m3u8?token=akr20086.Mo2fXpckDjsvoe7cN2_UhwykuiUQwZQQy6gm834B-klL5mVEz_3js-Lv6lmtPb6y
+http://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8?
